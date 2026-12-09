@@ -10,6 +10,7 @@
     <a href="#-getting-started">Getting Started</a> &middot;
     <a href="#-license">License</a>
   </p>
+  <img src="docs/assets/hero.png" alt="CxE EMEA Offsite 2026 Step Tracker screenshot" width="800" />
 </div>
 
 A lightweight, mobile-friendly step-tracking web app for the CxE EMEA
