@@ -1,6 +1,16 @@
-# CxE EMEA Offsite 2026: Step Tracker
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-1761A0.svg)](./LICENSE)
+<div align="center">
+  <img src="public/favicon.svg" alt="CxE EMEA Offsite 2026 logo" width="96" />
+  <h1>CxE EMEA Offsite 2026: Step Tracker</h1>
+  <p>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-1761A0.svg" alt="License: MIT" /></a>
+  </p>
+  <p>
+    <a href="#-features">Features</a> &middot;
+    <a href="#-tech-stack">Tech Stack</a> &middot;
+    <a href="#-getting-started">Getting Started</a> &middot;
+    <a href="#-license">License</a>
+  </p>
+</div>
 
 A lightweight, mobile-friendly step-tracking web app for the CxE EMEA
 Offsite 2026 in Munich. Drop in a roster of teams, set a daily goal, and
