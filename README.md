@@ -32,9 +32,9 @@ cloud sync.
 ## 🛠 Tech Stack
 
 - [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) (lazy-routed tabs via `React.lazy` + `Suspense`)
-- [Vite 7](https://vitejs.dev/) for dev/build (manual chunks for `firebase` + `react`)
+- [Vite 8](https://vitejs.dev/) for dev/build (manual chunks for `firebase` + `react`)
 - [Tailwind CSS 4](https://tailwindcss.com/) (via `@tailwindcss/vite`)
-- [Firebase 12](https://firebase.google.com/): Anonymous Auth + Firestore with persistent IndexedDB cache (optional)
+- [Firebase 13](https://firebase.google.com/): Anonymous Auth + Firestore with persistent IndexedDB cache (optional)
 - [lucide-react](https://lucide.dev/) icons
 - React Context for state; localStorage + Firestore IndexedDB for offline persistence
 
@@ -49,7 +49,7 @@ into any other project that wants the same visual language.
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 20+ and npm
+- [Node.js](https://nodejs.org/) 24.12+ and npm (required by Firebase 13; the built-in test runner needs at least 22.18 for TypeScript support)
 
 ### Install
 
@@ -79,6 +79,16 @@ npm run preview
 ```bash
 npm run typecheck
 ```
+
+### Test
+
+```bash
+npm test
+```
+
+Runs the pure-logic unit tests in `tests/` with Node's built-in test runner
+(no extra dependencies). Node 22.18+ is required for native TypeScript
+execution.
 
 ## 📁 Project Structure
 
@@ -141,9 +151,10 @@ referrer allowlist for production.
 
 The app is a static SPA. Run `npm run build` and publish the `dist/`
 folder to any static host (Firebase Hosting, Netlify, Cloudflare Pages,
-GitHub Pages, and similar). There is no CI/CD pipeline in this repo:
-the previous Azure Static Web Apps site has been retired, and pushes
-to `main` no longer deploy anywhere.
+GitHub Pages, and similar). CI (`.github/workflows/ci.yml`) runs
+typecheck, tests, and a production build on pushes and pull requests,
+but does not deploy: the previous Azure Static Web Apps site has been
+retired, and pushes to `main` do not deploy anywhere.
 
 For a production build with cloud sync, inject the `VITE_FIREBASE_*`
 variables at build time (see `.env.example` and
@@ -154,7 +165,7 @@ variables at build time (see `.env.example` and
 Issues and PRs are welcome. Please:
 
 1. Open an issue to discuss large changes first.
-2. Run `npm run typecheck` before pushing.
+2. Run `npm run typecheck`, `npm test`, and `npm run build` before pushing.
 3. Keep changes focused: small PRs are easier to review.
 
 ## 📄 License
