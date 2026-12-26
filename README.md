@@ -13,11 +13,20 @@
   <img src="docs/assets/hero.png" alt="CxE EMEA Offsite 2026 Step Tracker screenshot" width="800" />
 </div>
 
+**A Munich-themed team step tracker for the CxE EMEA Offsite 2026: log steps from any device and watch 8 teams climb a live leaderboard.**
+
 A lightweight, mobile-friendly step-tracking web app for the CxE EMEA
 Offsite 2026 in Munich. Drop in a roster of teams, set a daily goal, and
 let participants log their steps from any device: totals roll up live
 into per-walker and per-team leaderboards backed by an optional Firebase
-cloud sync.
+cloud sync. Twelve landmark and EMEA-history challenges add a tour of
+Munich to the team competition.
+
+> **Live demo:** no public demo is currently deployed. The previous Azure
+> Static Web Apps site has been retired; run the app locally with the
+> commands below.
+
+**Keywords:** step tracker · team step challenge · CxE EMEA Offsite 2026 · Munich · walking leaderboard · React · TypeScript · Vite · Firebase · Tailwind CSS
 
 ## ✨ Features
 
@@ -65,7 +74,8 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open http://localhost:5000 (the Vite dev and preview servers are
+configured for port 5000).
 
 ### Build & Preview
 
